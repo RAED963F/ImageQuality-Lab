@@ -1,0 +1,91 @@
+[
+  {
+    "filename": "reference.png",
+    "width": 480,
+    "height": 360,
+    "analyzed_width": 480,
+    "analyzed_height": 360,
+    "format": "PNG",
+    "brightness": 131.367,
+    "contrast": 40.254,
+    "dark_clipping_pct": 0.0,
+    "bright_clipping_pct": 0.0,
+    "sharpness": 342.994,
+    "high_frequency_mad": 1.0,
+    "jpeg_block_ratio": null,
+    "entropy_bits": 7.314,
+    "warnings": []
+  },
+  {
+    "filename": "blurred.png",
+    "width": 480,
+    "height": 360,
+    "analyzed_width": 480,
+    "analyzed_height": 360,
+    "format": "PNG",
+    "brightness": 131.368,
+    "contrast": 36.425,
+    "dark_clipping_pct": 0.0,
+    "bright_clipping_pct": 0.0,
+    "sharpness": 2.155,
+    "high_frequency_mad": 1.0,
+    "jpeg_block_ratio": null,
+    "entropy_bits": 7.192,
+    "warnings": []
+  },
+  {
+    "filename": "dark.png",
+    "width": 480,
+    "height": 360,
+    "analyzed_width": 480,
+    "analyzed_height": 360,
+    "format": "PNG",
+    "brightness": 32.518,
+    "contrast": 10.106,
+    "dark_clipping_pct": 0.0,
+    "bright_clipping_pct": 0.0,
+    "sharpness": 22.177,
+    "high_frequency_mad": 0.0,
+    "jpeg_block_ratio": null,
+    "entropy_bits": 5.321,
+    "warnings": [
+      "Low global contrast; this may be intentional."
+    ]
+  },
+  {
+    "filename": "noisy.png",
+    "width": 480,
+    "height": 360,
+    "analyzed_width": 480,
+    "analyzed_height": 360,
+    "format": "PNG",
+    "brightness": 130.832,
+    "contrast": 41.964,
+    "dark_clipping_pct": 0.0,
+    "bright_clipping_pct": 0.001,
+    "sharpness": 3219.444,
+    "high_frequency_mad": 38.0,
+    "jpeg_block_ratio": null,
+    "entropy_bits": 7.411,
+    "warnings": []
+  },
+  {
+    "filename": "compressed.jpg",
+    "width": 480,
+    "height": 360,
+    "analyzed_width": 480,
+    "analyzed_height": 360,
+    "format": "JPEG",
+    "brightness": 131.421,
+    "contrast": 40.326,
+    "dark_clipping_pct": 0.0,
+    "bright_clipping_pct": 0.0,
+    "sharpness": 348.964,
+    "high_frequency_mad": 0.0,
+    "jpeg_block_ratio": 93685.824,
+    "entropy_bits": 4.259,
+    "warnings": [
+      "Elevated 8-pixel boundary ratio; possible block artifacts."
+    ]
+  }
+]

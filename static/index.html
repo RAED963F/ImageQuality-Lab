@@ -1,0 +1,7 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ImageQuality Lab</title><link rel="stylesheet" href="/static/style.css"></head>
+<body><main><header><div><h1>ImageQuality Lab</h1><p>Inspect, compare and export image diagnostics.</p></div><a href="/docs">API docs ↗</a></header>
+<section class="upload"><label for="files"><strong>Choose images</strong><span>JPEG, PNG, WebP, BMP or TIFF · up to 8 files</span></label><input id="files" type="file" accept="image/*" multiple><button id="analyze">Analyze images</button><p id="status" role="status">No images analyzed yet.</p></section>
+<section id="results" hidden><div class="section-head"><h2>Comparison</h2><div><button id="csv" class="secondary">Export CSV</button> <button id="json" class="secondary">Export JSON</button></div></div><div class="table-wrap"><table id="comparison"></table></div><div id="cards"></div></section>
+<footer>Diagnostic metrics are content-dependent, not a calibrated perceptual quality rating. Compare similar scenes and resolutions.</footer></main>
+<script src="/static/app.js"></script></body></html>
